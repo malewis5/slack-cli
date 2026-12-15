@@ -1,5 +1,11 @@
 # slack-cli
 
+## 4.16.1
+
+### Patch Changes
+
+- 5b71a35: The `slack create` command now accepts the `--environment` flag in any case, like `slack app link`, and rejects `deploy` before creating the project, since only `local` and `deployed` can link an app.
+
 ## 4.16.0
 
 ### Minor Changes
